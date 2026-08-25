@@ -7,6 +7,6 @@ Chemical Engineer with several years of hands-on programming experience
 automation — combining my engineering background with tools like Python, 
 SQL, Excel and Power BI.
 
-📊 Check out my data analysis projects: [data-analysis-portfolio](link-al-repo)
+📊 Check out my data analysis projects: 
 
 📫 mandreanoelia@gmail.com
